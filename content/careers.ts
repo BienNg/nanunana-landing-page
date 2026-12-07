@@ -292,7 +292,7 @@ const rolesVi: Role[] = [
   {
     slug: "cham-soc-khach-hang",
     title: "Chăm sóc khách hàng – Sài Gòn / Hà Nội",
-    open: ok(true),
+    open: ok(false),
     type: ok("Toàn thời gian / Bán thời gian"),
     location: ok("TP. Hồ Chí Minh · Hà Nội"),
     summary: ok(
@@ -520,7 +520,7 @@ const rolesDe: Role[] = [
   {
     slug: "cham-soc-khach-hang",
     title: "Kundenservice – Sài Gòn / Hà Nội",
-    open: ok(true),
+    open: ok(false),
     type: ok("Vollzeit / Teilzeit"),
     location: ok("Ho-Chi-Minh-Stadt · Hanoi"),
     summary: ok(
